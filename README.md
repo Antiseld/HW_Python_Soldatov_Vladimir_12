@@ -1,0 +1,1 @@
+# HW_Python_Soldatov_Vladimir_12
